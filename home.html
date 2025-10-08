@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    
+    <head>
+
+        <meta charset="UTF-8">  
+        <title>home</title>  <!--title in the browser tab-->
+        <link rel="icon" type="image/png"  href="images/icon-united-nations.png"> <!--icon in the browser tab-->
+        <link rel="stylesheet" href="Global_style.css">
+        
+
+
+    
+
+    <style>
+     
+        /*------------------- internal css for home page --------------------------*/
+        html{
+            scroll-behavior: smooth;
+        }
+        .image-container {
+            position: relative;
+            text-align: center;
+            color: white;
+
+        }
+        .image-container img {
+            width: 100%;
+            height: auto;
+        }
+        .text-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;    
+        }
+        .text-overlay h1{
+            font-size: 8em;
+            
+        }
+        .read-more-btn {
+            position: relative;
+            top: 10px;
+            background-color: white; /* Blue color */
+            color: black;
+            border: none;
+            padding: 12px 30px;
+            font-size: 16px;
+            border-radius: 50px; /* Makes it oval */
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .read-more-btn:hover {
+            background-color: rgb(153, 210, 210);
+            color: black;
+            padding: 15px 35px;
+            
+        }
+
+        .fact-box-title{
+            position: relative;
+            top: 10px;
+            text-align: center;
+            font-size: 1.4em;
+            margin-bottom: 20px;
+            
+        }
+
+        #fact-table{
+            width: 100%;
+            table-layout: fixed;
+            text-align: center;
+        }
+
+
+        .fact-box {
+            background-color: black;
+            color: white;
+            padding: 20px;
+            border-radius: 13px;
+            margin: 20px;
+            display: inline-block;
+            width: 90%;
+            height: 230px;
+            min-width: 150px;
+            vertical-align: top;
+            position: relative;
+            
+        }
+
+
+        .fact-box h3 {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .fact-box p {
+            text-align: center;
+            font-size: 1.1em;
+            margin: 0;
+            margin-bottom: 20px;
+        }
+
+        .actions-head {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            justify-content: center;
+            font-size: 1.8em;
+
+        }
+
+        .fact-box a{
+            color: black;
+        }
+        .actions {
+            border: 2px solid black;
+            border-radius: 15px;
+            padding: 20px;
+            width: 95%;
+            
+            margin: 20px auto;
+            text-align: center;
+        }
+
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+            border-top: 2px solid black;
+            padding-top: 15px;
+        }
+        .stat {
+            text-align: center;
+        }
+        .stat h2 {
+            margin: 10px;
+            font-size: 2rem;
+        }
+        .stat p {
+            margin: 0;
+            font-size: 1rem;
+        }
+
+
+        .join-the-movement {
+            text-align: center;
+            padding: 30px;
+            border-top: 2px solid black;
+
+            margin-top: 20px;
+        }
+        .join-the-movement h2 {
+            font-size: 2rem;
+        }
+        .join-the-movement p {
+            font-size: 1.2rem;
+            margin: 10px 0;
+        }
+        .take-acion {
+            background: black;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            display: inline-block;
+            margin-top: 10px;
+            transition: 0.3s ease;
+        }
+        .take-acion:hover {
+            background: #005f56;
+            padding: 15px 35px;
+        }
+       </style>
+    </head>   
+           
+
+    <body>
+    <!--Navigathin bar-->
+    <nav class="navbar">
+        
+        <ul>
+            <li><img src="images/united-nations-white.png" style="float: left;height: 33px;" alt="united-nations-white.png"></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="Editor'sPage_ST2.html">About</a></li>
+            <li><a href="TeamPage.html">Editors</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="Feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+    <!--Navigathin bar ends here-->
+
+
+    <!--Main image and text-->
+
+    <div class="image-container">
+        <img src="images/sea1.jpg" alt="Background Image">
+        <figcaption><a style="color: black;" href="https://www.freepik.com/photos/reef-habitats/3">Image by freepik.com</a></figcaption>
+        <div class="text-overlay">
+            <h1>Life below water</h1>
+            <p style="font-size: larger;">"SDG 14 aims to conserve and sustainably use oceans, seas, and marine resources for sustainable development."</p>
+            <button class="read-more-btn"><a style="color: black;" href="#fact-box-title">Read More</a></button>
+        </div>
+    </div>
+
+    
+    <!--main container od information-->
+    <div class="actions">
+        <div class="actions-head">
+            <img src="images/fist icon.png" alt="Fish Icon" style="width: 80px;">
+            <h1>GOAL 14</h1>
+        </div>
+        <p style="font-size: 1.5em;">Oceans cover over 70% of our planet and are 
+            essential for life. SDG 14 aims to protect marine ecosystems, reduce pollution, 
+            and promote sustainable use of ocean resources.</p>
+
+            <div class="stats">
+                <div class="stat">
+                    <h2>10</h2>
+                    <p>Targets</p>
+                </div>
+                <div class="stat">
+                    <h2>134</h2>
+                    <p>Events</p>
+                </div>
+                <div class="stat">
+                    <h2>44</h2>
+                    <p>Publications</p>
+                </div>
+                <div class="stat">
+                    <h2>2872</h2>
+                    <p>Actions</p>
+                </div>
+            </div>
+
+            <div class="join-the-movement">
+                <h2>Join the Movement</h2>
+                <p>Your actions can help protect our oceans. Learn how you can contribute!</p>
+                <a style="font-size: large;" href="volunteer.html" class="take-acion">Volunteer</a>
+            </div>
+</div>
+
+
+<!--fact boxes (some numbers to represent the why sea matters)-->
+
+<div class="fact-box-title" id="fact-box-title">
+    <h2 style="margin-bottom: 20px;">Why It Matters</h2>
+    <p>Oceans provide food, regulate climate, and support biodiversity. Yet, pollution and overfishing threaten marine life.</p>
+</div>
+
+
+<table id="fact-table">
+    <tr>
+    <td >
+        <div class="fact-box">
+            <h3>3 Billion</h3>
+            <p>People rely on oceans for livelihood.</p>
+            <button class="read-more-btn"><a href="content_page_ST4.html">Read More</a></button>
+        </div>
+    </td>
+    <td>
+        <div class="fact-box">
+            <h3>90%</h3>
+            <p>Of big fish populations are overfished.</p>
+            <button class="read-more-btn"><a href="content_page_ST3.html">Read More</a></button>
+        </div>
+    </td>  
+    <td> 
+        <div class="fact-box">
+            <h3>50%</h3>
+            <p>Of coral reefs are already lost.</p>
+            <button class="read-more-btn"><a href="content_page_ST1.html">Read More</a></button>
+        </div>
+    </td> 
+    <td>
+        <div class="fact-box">
+            <h3>8 million</h3>
+            <p>tons of plastic end up in the ocean yearly.</p>
+            <button class="read-more-btn"><a href="content_page_ST2.html">Read More</a></button>
+        </div>
+    </td>
+</table>
+
+
+<footer>
+        
+        
+    <div class="overlay"></div> 
+
+    <table id="footer-table">
+    
+        <tr>
+
+            <td>   
+
+                <div class="bottom-links">
+                    <a href="Editor'sPage_ST1.html">Editor's page Student 1</a>
+                    <a href="Editor'sPage_ST2.html">Editor's page Student 2</a>
+                    <a href="Editor'sPage_ST3.html">Editor's page Student 3</a>
+                    <a href="Editor'sPage_ST4.html">Editor's page Student 4</a> 
+                </div>
+            </td>
+
+            <td>
+                <div style="font-size: large;" class="bottom-links">
+                    <a href="home.html">Home</a>
+                    <a href="TeamPage.html">About Us</a>
+                    <a href="volunteer.html">Volunteer</a>
+                    <a style="font-size: small; margin-top: 20px;" href="https://www.cabo-adventures.com/en/blog/are-whale-sharks-dangerous/">image by cabo-adventures.com</a>
+                    
+                </div>
+
+
+            </td>
+            
+            <td>
+                <div class="bottom-links">
+                    <a href="content_page_ST2.html">Above Page is made by Yasiru</a>
+                    <a href="yasiru_info.html">Go to Profile</a>
+                    <a href="Editor'sPage_ST2.html">Go to Editor's Page</a>
+                </div>
+            </td>
+            
+        </tr>
+        
+    </table>
+</footer>
+    </body>
+
+    
+
+ 
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

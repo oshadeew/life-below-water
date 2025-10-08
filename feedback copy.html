@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="Global_style.css">
+    <meta charset="UTF-8">
+    <title>Feedback Form</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            background-color: rgb(153, 210, 210); 
+        }
+
+        .glass-background {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: rgba(39, 110, 115, 0.8);
+            border-radius: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            position: relative; /* to ensure container stays above the content */
+            z-index: 1;
+        }
+
+        h1 {
+            text-align: center;
+            color: #021a47;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+
+        fieldset {
+            border: 2px solid #66ccff;
+            border-radius: 5px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        legend {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #66ccff;
+            padding: 0 10px; 
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        textarea,
+        select,
+        input[type="date"],
+        input[type="datetime-local"],
+        input[type="file"] {
+            width: calc(100% - 20px); /* Adjusting width to account for margin */
+            padding: 10px;
+            margin: 0 10px 15px 0; /* Adding right margin */
+            border: 1px solid #66ccff;
+            border-radius: 5px;
+            background: #e6f7ff;
+            color: #003366;
+        }
+
+        input[type="checkbox"],
+        input[type="radio"] {
+            margin-right: 10px;
+        }
+
+        label, input {
+            display: inline-block;
+            margin-right: 10px;
+        }
+
+        button[type="submit"],
+        button[type="reset"] {
+            padding: 10px 20px;
+            background: #0b93d2;
+            border: none;
+            border-radius: 5px;
+            color: #ffffff;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        button[type="submit"]:hover,
+        button[type="reset"]:hover {
+            background: #062544;
+        }
+
+        .form-buttons {
+            display: flex;
+            justify-content: center; /* to Center the buttons */
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        /* Starfish Rating Styles */
+        .starfish-rating {
+            display: flex;
+            justify-content: center;
+            gap: 15px; /* Adds space between images */
+            margin-bottom: 20px;
+        }
+
+        .starfish-rating input[type="radio"] {
+            display: none; /* Hide the radio buttons */
+        }
+
+        .starfish-rating label {
+            cursor: pointer;
+            position: relative;
+        }
+
+        .starfish-rating img {
+            width: 60px; /* Increased size */
+            height: 60px; /* Increased size */
+            transition: transform 0.2s ease;
+        }
+
+        .starfish-rating img:hover {
+            transform: scale(1.2);
+        }
+
+        .starfish-rating input[type="radio"]:checked + img {
+            filter: brightness(1.2); /* Highlight selected starfish */
+        }
+
+        .char-count {
+            font-size: 0.9em;
+            color: #66ccff;
+            text-align: right;
+            margin-right: 10px; /* Align with input fields */
+        }
+
+        /* Submission Message Styles */
+        .submission-message {
+            text-align: center;
+            margin-top: 20px;
+            padding: 10px;
+            background: #4CAF50; /* Green background */
+            color: #ffffff; /* White text */
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <!--Navigathin bar-->
+    <nav class="navbar">
+        
+        <ul>
+            <li><img src="images/united-nations-white.png" style="float: left;height: 33px;" alt="united-nations-white.png"></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="Editor'sPage_ST2.html">About</a></li>
+            <li><a href="TeamPage.html">Editors</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="Feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+    <!--Navigathin bar ends here-->
+    <div class="glass-background" style="margin-top: 100px;">
+        <h1>Feedback Form</h1>
+        <form id="feedbackForm" action="#" method="POST">
+
+            <!-- Personal Details Section -->
+            <fieldset>
+                <legend>Personal Details</legend>
+                <label for="fullName">Full Name:</label>
+                <input type="text" id="fullName" name="fullName" required title="Please enter your full name.">
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required title="Please enter a valid email address.">
+
+                <label for="phone">Telephone Number:</label>
+                <input type="tel" id="phone" name="phone" required title="Please enter a valid phone number.">
+
+                <label for="address">Address:</label>
+                <textarea id="address" name="address" rows="4" required title="Please enter your address."></textarea>
+            </fieldset>
+
+            <!-- Feedback Details Section -->
+            <fieldset>
+                <legend>Feedback Details</legend>
+
+                <label for="comment">Comment or Message:</label>
+                <textarea id="comment" name="comment" maxlength="500" required title="Please enter your feedback."></textarea>
+                <div class="char-count">Remaining characters: 500</div>
+
+                <label for="issueType">Type of Issue:</label>
+                <select id="issueType" name="issueType">
+                    <option value="general">General Feedback</option>
+                    <option value="technical">Technical Issue</option>
+                    <option value="suggestion">Suggestion</option>
+                </select>
+
+                <label for="preferences">Preferences (To select multiple use ctrl or cmd):</label>
+                <select id="preferences" name="preferences" multiple>
+                    <option value="newsletter">Find more information</option>
+                    <option value="updates">Donations</option>
+                    <option value="volunteer">Volunteer Opportunities</option>
+                </select>
+
+                <label>How did you hear about us?</label>
+                <input list="sources" name="source" id="source">
+                <datalist id="sources">
+                    <option value="Social Media">
+                    <option value="Friend">
+                    <option value="Website">
+                    <option value="Advertisement">
+                </datalist><br>
+                <br>
+
+                <label>Preferred Contact Method:</label>
+                <input type="checkbox" id="emailContact" name="contactMethod" value="email">
+                <label for="emailContact">Email</label>
+                <input type="checkbox" id="phoneContact" name="contactMethod" value="phone">
+                <label for="phoneContact">Phone</label>
+                <br>
+
+                <label for="date">Date of Feedback:</label>
+                <input type="date" id="date" name="date" required>
+                <br>
+
+                <label for="attachment">Upload Attachment:</label>
+                <input type="file" id="attachment" name="attachment">
+
+                <!-- Starfish Rating Section -->
+                <div class="starfish-rating">
+                    <label>
+                        <input type="radio" name="rating" value="1">
+                        <img src="images/starfish_01.png" alt="1 Starfish">
+                    </label>
+                    <label>
+                        <input type="radio" name="rating" value="2">
+                        <img src="images/starfish_02.png" alt="2 Starfish">
+                    </label>
+                    <label>
+                        <input type="radio" name="rating" value="3">
+                        <img src="images/starfish_03.png" alt="3 Starfish">
+                    </label>
+                    <label>
+                        <input type="radio" name="rating" value="4">
+                        <img src="images/starfish_04.png" alt="4 Starfish">
+                    </label>
+                    <label>
+                        <input type="radio" name="rating" value="5">
+                        <img src="images/starfish_05.png" alt="5 Starfish">
+                    </label>
+                </div>
+            </fieldset>
+
+            <!-- Form Buttons -->
+            <div class="form-buttons">
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Clear Form</button>
+            </div>
+        </form>
+    </div>
+    <footer>
+        
+        
+        <div class="overlay"></div> 
+    
+        <table id="footer-table">
+        
+            <tr>
+    
+                <td>   
+    
+                    <div class="bottom-links">
+                        <a href="Editor'sPage_ST1.html">Editor's page Student 1</a>
+                        <a href="Editor'sPage_ST2.html">Editor's page Student 2</a>
+                        <a href="Editor'sPage_ST3.html">Editor's page Student 3</a>
+                        <a href="Editor'sPage_ST4.html">Editor's page Student 4</a> 
+                    </div>
+                </td>
+    
+                <td>
+                    <div style="font-size: large;" class="bottom-links">
+                        <a href="home.html">Home</a>
+                        <a href="TeamPage.html">About Us</a>
+                        <a href="volunteer.html">Volunteer</a>
+                        <a style="font-size: small; margin-top: 20px;" href="https://www.cabo-adventures.com/en/blog/are-whale-sharks-dangerous/">image by cabo-adventures.com</a>
+                        
+                    </div>
+    
+    
+                </td>
+                
+                <td>
+                    <div class="bottom-links">
+                        <a href="content_page_ST2.html">Above Page is made by senadi</a>
+                        <a href="senadi_info.html">Go to Profile</a>
+                        <a href="Editor'sPage_ST3.html">Go to Editor's Page</a>
+                    </div>
+                </td>
+                
+            </tr>
+            
+        </table>
+    </footer>
+</body>
+</html>

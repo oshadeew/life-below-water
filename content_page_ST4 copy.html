@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livelihood of fishermen - Life Below Water</title>
+    <link rel="icon" type="image/png"  href="images/icon-united-nations.png"> <!--icon in the browser tab-->
+    <link rel="stylesheet" href="Global_style.css">
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #021a47; /* Dark blue background */
+            color: #ffffff; /* White text */
+            line-height: 1.6;
+        }
+        h1{
+            font-family: 'Poppins', sans-serif;
+            text-transform: capitalize;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1, h2, h3 {
+            color: #ffffff; 
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 500px;
+            background: url('https://images.pexels.com/photos/2131967/pexels-photo-2131967.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Intro Paragraph */
+        .intro {
+            text-align: center;
+            margin: 40px auto;
+            max-width: 800px;
+            font-size: 1.1em;
+            color: #ffffff;
+            line-height: 1.8;
+        }
+
+        /* Content Sections */
+        .content-section {
+            margin: 40px 0;
+            padding: 20px;
+            background: #677d9c; 
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            color: #333; /* Dark text */
+        }
+
+        .content-section h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #021a47; 
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2 columns */
+            gap: 20px; 
+        }
+
+        .content-card {
+            background: #acbbca; 
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            color: #021a47; 
+            position: relative;
+            overflow: hidden;
+        }
+
+        .content-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .content-card h3 {
+            margin: 15px 0 10px;
+            font-size: 1.3em;
+            color: #021a47; 
+        }
+
+        .content-card p {
+            font-size: 0.9em;
+            color: #3b3a3a;
+        }
+
+        /* Image and Overlay Styles */
+        .image-container {
+            position: relative;
+            width: 100%;
+            height: 200px; 
+            overflow: hidden;
+            border-radius: 10px;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(218, 217, 217, 0.7); 
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            padding: 20px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .content-card:hover .overlay {
+            opacity: 1; /* Show overlay on hover */
+        }
+
+        .content-card:hover img {
+            transform: scale(1.1); /* Zoom effect on hover */
+        }
+
+        /* Call to Action Section */
+        .cta-section {
+            text-align: center;
+            margin: 40px 0;
+            padding: 40px 20px;
+            background: #02354f; /* Light blue background */
+            color: #ffffff; /* White text */
+            border-radius: 10px;
+        }
+
+        .cta-section h2 {
+            margin-bottom: 20px;
+        }
+
+        .cta-section a {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #021a47; /* Dark blue button */
+            color: #ffffff; /* White text */
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            transition: background 0.3s ease;
+        }
+
+        .cta-section a:hover {
+            background: #0b93d2; /* Lighter blue on hover */
+        }
+
+        /* Go to Top Button */
+        .go-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #66ccff; /* Light blue */
+            color: #021a47; /* Dark blue text */
+            padding: 10px 15px;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 1.2em;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transition: background 0.3s ease;
+        }
+
+        .go-to-top:hover {
+            background: #0b93d2; /* Lighter blue on hover */
+        }
+
+        
+    </style>
+</head>
+<body>
+    <!--Navigathin bar-->
+    <nav class="navbar">
+        
+        <ul>
+            <li><img src="images/united-nations-white.png" style="float: left;height: 33px;" alt="united-nations-white.png"></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="Editor'sPage_ST4.html">About</a></li>
+            <li><a href="TeamPage.html">Editors</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="Feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+    <!--Navigathin bar ends here-->
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div>
+            <h1>Livelihood Of Fishermen</h1>
+        </div>
+    </div>
+
+    <!-- Intro Paragraph -->
+    <div class="container">
+        <div class="intro">
+            <p>
+                Fishermen play a vital role in coastal and inland communities, earning their livelihood by harvesting 
+                the bounty of rivers, lakes, and seas. Their daily lives are shaped by the rhythms of 
+                nature, as they often venture out during early hours to secure fresh catches. Fishing is 
+                not just a profession but a tradition for many families, passed down through generations. 
+                Despite facing challenges such as unpredictable weather, fluctuating markets, and 
+                sustainability concerns, fishermen remain resilient, contributing significantly to the 
+                food supply and the economy. Their connection to the water and their dedication to their 
+                craft symbolize a deep bond with the environment and a commitment to providing for their 
+                communities.
+            </p>
+        </div>
+    </div>
+
+    <!-- Challenges Faced by Fishermen Section -->
+    <div class="container">
+        <div id="causes" class="content-section">
+            <h2>Challenges Faced by Fishermen</h2>
+            <div class="content-grid">
+                <div class="content-card">
+                    <h3>Economic Pressure</h3>
+                    <div class="image-container">
+                        <img src="https://images.pexels.com/photos/3871782/pexels-photo-3871782.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Economic Pressure">
+                        <div class="overlay">
+                            <p>Fluctuating market prices, high fuel costs, and limited access to modern equipment make it difficult to sustain their income.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <h3>Health and Safety Risks</h3>
+                    <div class="image-container">
+                        <img src="https://images.pexels.com/photos/16843918/pexels-photo-16843918/free-photo-of-man-standing-on-a-fishing-boat-in-the-harbor.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Health and Safety Risks">
+                        <div class="overlay">
+                            <p>Long hours at sea, exposure to harsh weather, and lack of proper safety measures pose significant risks.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <h3>Marine Pollution</h3>
+                    <div class="image-container">
+                        <img src="https://images.pexels.com/photos/4328208/pexels-photo-4328208.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Marine Pollution">
+                        <div class="overlay">
+                            <p>Marine pollution, including plastic waste and oil spills, damages ecosystems and reduces fish availability.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="content-card">
+                    <h3>Natural Disasters</h3>
+                    <div class="image-container">
+                        <img src="https://images.pexels.com/photos/30999888/pexels-photo-30999888/free-photo-of-vibrant-ocean-wave-crashing-on-sunny-beach.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Natural Disasters">
+                        <div class="overlay">
+                            <p>Tsunamis, hurricanes, and floods can devastate fishing communities, causing loss of livelihood and damage to boats and gear.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action Section -->
+        <div id="cta" class="cta-section">
+            <h2>Support our Fisherman!!</h2>
+            <p>Support sustainable fishing communities—protect our oceans and empower fishermen for a brighter future. Join the cause today!</p>
+            <a href="#">Get Involved</a>
+        </div>
+    </div>
+
+    <!-- Go to Top Button -->
+    <a href="#" class="go-to-top">↑</a>
+
+    <footer>
+        
+        
+        <div class="overlay"></div> 
+    
+        <table id="footer-table">
+        
+            <tr>
+    
+                <td>   
+    
+                    <div class="bottom-links">
+                        <a href="Editor'sPage_ST1.html">Editor's page Student 1</a>
+                        <a href="Editor'sPage_ST2.html">Editor's page Student 2</a>
+                        <a href="Editor'sPage_ST3.html">Editor's page Student 3</a>
+                        <a href="Editor'sPage_ST4.html">Editor's page Student 4</a> 
+                    </div>
+                </td>
+    
+                <td>
+                    <div style="font-size: large;" class="bottom-links">
+                        <a href="home.html">Home</a>
+                        <a href="TeamPage.html">About Us</a>
+                        <a href="volunteer.html">Volunteer</a>
+                        <a style="font-size: small; margin-top: 20px;" href="https://www.cabo-adventures.com/en/blog/are-whale-sharks-dangerous/">image by cabo-adventures.com</a>
+                        
+                    </div>
+    
+    
+                </td>
+                
+                <td>
+                    <div class="bottom-links">
+                        <a href="content_page_ST2.html">Above Page is made by Kethmi</a>
+                        <a href="kethmi_info.html">Go to Profile</a>
+                        <a href="Editor'sPage_ST4.html">Go to Editor's Page</a>
+                    </div>
+                </td>
+                
+            </tr>
+            
+        </table>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Member 1</title>
+    <link rel="icon" type="image/png"  href="images/icon-united-nations.png"> <!--icon in the browser tab-->
+    <link rel="stylesheet" href="Global_style.css">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+           
+            
+            justify-content: center;
+            margin-top: 80px;
+
+        }
+        .container {
+            margin-bottom: 40px;
+            margin-left: 50px;
+            margin-right: 50px;
+            display: flex;
+            flex-direction: row;
+            align-items: flex-start;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            max-width: 100%;
+            width: 90%;
+            overflow: auto;
+        }
+        .team-member-column {
+            width: 30%; /* Adjusted to match the team-member-container width */
+            margin-right: 20px; /* Added to create space between columns */
+        }
+        .team-member-container {
+            border-style: solid;
+            border-color: #333;
+            box-sizing: border-box;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 10px; /* Added to create space between team-member-container and contact-details */
+            width: 100%;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .team-member-container:hover {
+            transform: scale(1.02); /* Slight zoom effect */
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Shadow effect */
+        }
+        .team-member img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        .team-member img:hover {
+            transform: scale(1.1); /* Zoom effect on hover */
+        }
+        .bio, .container-frustrations, .container-skills, .container-goals, .volunteer-container, .contact-details {
+            border-style: solid;
+            border-color: #333;
+            width: 100%;
+            padding: 20px;
+            box-sizing: border-box;
+            text-align: justify;
+            background-color: rgba(233, 234, 234, 0.6);
+            border-radius: 10px;
+            margin-bottom: 10px; /* Consistent spacing between containers */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .bio:hover, .container-frustrations:hover, .container-skills:hover, .container-goals:hover, .contact-details:hover {
+            transform: scale(1.02); /* Slight zoom effect */
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Shadow effect */
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .details {
+            margin-top: 20px;
+            text-align: center;
+        }
+        .details h2 {
+            color: #555;
+        }
+        .details p {
+            color: #777;
+        }
+        .goals-row {
+            display: flex;
+            justify-content: space-evenly;
+            margin-top: 10px;
+            align-items: center;
+        }
+        .goal-item {
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease;
+        }
+        .goal-item:hover {
+            transform: scale(1.1); /* Zoom effect on hover */
+        }
+        .goal-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .volunteer-table {
+            width: 100%;
+            margin: 10px auto;
+            text-align: left;
+            border-collapse: collapse;
+        }
+        .volunteer-table th, .volunteer-table td {
+            border: 1px solid #777;
+            padding: 8px;
+            transition: background-color 0.3s ease;
+        }
+        .volunteer-table tr:hover {
+            background-color: #f0f0f0; /* Light gray background on row hover */
+        }
+        .volunteer-table tr:hover td {
+            background-color: #e0e0e0; /* Slightly darker gray on cell hover */
+        }
+        .date-available {
+            display: inline-block;
+            padding: 5px 10px;
+            margin: 2px;
+            background-color: #e0f7fa;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .date-available:hover {
+            background-color: #80deea; /* Hover effect */
+            transform: scale(1.05); /* Slight zoom effect */
+        }
+        .date-available.available {
+            background-color: #a5d6a7; /* Color for available dates */
+        }
+        .date-available.available:hover {
+            background-color: #66bb6a; /* Hover effect for available dates */
+        }
+
+        /* Skill Level Styles */
+        .container-skills:hover .skill-level .level {
+            width: var(--skill-level); /* Animate to the skill level */
+        }
+        .skill-level {
+            width: 100%;
+            background-color: #e0e0e0;
+            border-radius: 5px;
+            overflow: hidden;
+            margin: 10px 0;
+        }
+        .skill-level .level {
+            height: 10px;
+            background-color: #4caf50; /* Green color for skill level */
+            border-radius: 5px;
+            width: 0; /* Start with 0 width */
+            transition: width 0.5s ease; /* Smooth transition for width */
+        }
+
+        /* Contact Form Styles */
+        .contact-details form {
+            display: flex;
+            flex-direction: column;
+        }
+        .contact-details label {
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .contact-details input, .contact-details textarea {
+            margin-bottom: 10px;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-family: 'Poppins', sans-serif;
+        }
+        .contact-details input[disabled] {
+            background-color: #f0f0f0; /* Gray background for disabled fields */
+            cursor: not-allowed; /* Show not-allowed cursor */
+        }
+        .contact-details textarea {
+            resize: vertical;
+            height: 100px;
+        }
+        .contact-details button {
+            padding: 10px;
+            background-color: #4caf50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .contact-details button:hover {
+            background-color: #45a049;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .team-member-column {
+                width: 100%;
+                margin-right: 0;
+            }
+            .team-member-container {
+                width: 100%;
+                margin-bottom: 10px; /* Consistent spacing in mobile view */
+            }
+            .team-member img {
+                width: 150px;
+                height: 150px;
+            }
+            .details h2 {
+                font-size: 1.2em;
+            }
+            .details p {
+                font-size: 0.9em;
+            }
+            .bio, .container-frustrations, .container-skills, .container-goals, .volunteer-container, .contact-details {
+                width: 100%;
+                padding: 15px;
+            }
+            .goals-row {
+                flex-wrap: wrap;
+            }
+            .goal-item {
+                width: 60px;
+                height: 60px;
+            }
+            .volunteer-table {
+                width: 100%;
+                overflow-x: auto; /* Allow horizontal scrolling for small screens */
+            }
+            .date-available {
+                padding: 5px 8px;
+                font-size: 0.9em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        
+        <ul>
+            <li><img src="images/united-nations-white.png" style="float: left;height: 33px;" alt="united-nations-white.png"></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="Editor'sPage_ST4.html">About</a></li>
+            <li><a href="TeamPage.html">Editors</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="Feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+    <div class="container" style="text-align: center;margin-top: 60px;">
+        <!-- Team Member Column -->
+        <div class="team-member-column">
+            <div class="team-member-container">
+                <div class="team-member" tabindex="0">
+                    <h1>Personal Details</h1>
+                    <img src="https://avataaars.io/?avatarStyle=Transparent&topType=LongHairStraight2&accessoriesType=Blank&hairColor=Black&facialHairType=Blank&clotheType=BlazerSweater&eyeType=Default&eyebrowType=Default&mouthType=Default&skinColor=Light" alt="Oshadee Bindya">
+                    <div class="details">
+                        <h2>Name: Oshadee Bindya</h2>
+                        <p>Age: 18</p>
+                        <p>Location: Sri Lanka</p>
+                        <p>Work: Student</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Details Form -->
+            <div class="contact-details">
+                <h2>Contact Me</h2>
+                <form>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" value="Oshadee Bindya" disabled>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" value="oshadee.20231537@iit.ac.lk" disabled>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" required></textarea>
+
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Main Content Column -->
+        <div style="width: 70%;">
+            <div class="bio">
+                <p><strong>Short Bio:</strong></p>
+                <p>I am a first year computer science student at University of Westmoreland through the informatics institute of technology and I'm passionate about UI/ UX designing and AI and data science. Even though I'm still exploring which path to step on, I'm determined to find the path which aligns with my skills and interests the best. Besides, my studies I am also an active volunteer who dedicated time for volunteering projects to make a positive impact on society. I never miss the opportunity to learn new things and contribute to the world</p>
+            </div>
+            <div class="container-frustrations">
+                <p><strong>Frustrations:</strong></p>
+                <ul>
+                    <li>Perfectionism</li>
+                    <li>Managing time</li>
+                </ul>
+            </div>
+            <div class="container-skills">
+                <p><strong>Skills:</strong></p>
+                <ul>
+                    <li>
+                        <p>Communication skills</p>
+                        <div class="skill-level" style="--skill-level: 80%;">
+                            <div class="level"></div> <!-- 80% skill level -->
+                        </div>
+                    </li>
+                    <li>
+                        <p>Leadership </p>
+                        <div class="skill-level" style="--skill-level: 90%;">
+                            <div class="level"></div> <!-- 90% skill level -->
+                        </div>
+                    </li>
+                    <li>
+                        <p>Team working skills</p>
+                        <div class="skill-level" style="--skill-level: 75%;">
+                            <div class="level"></div> <!-- 75% skill level -->
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="container-goals">
+                <p><strong>UN Goals I Support:</strong></p>
+                <div class="goals-row">
+                    <div class="goal-item">
+                        <img src="images/8.png" alt="UN Goal 8">
+                    </div>
+                    <div class="goal-item">
+                        <img src="images/9.png" alt="UN Goal 9">
+                    </div>
+                    <div class="goal-item">
+                        <img src="images/6.png" alt="UN Goal 6">
+                    </div>
+                    <div class="goal-item">
+                        <img src="images/13.png" alt="UN Goal 13">
+                    </div>
+                </div>
+            </div>
+            <div class="volunteer-container">
+                <p><strong>Volunteer Schedule:</strong></p>
+                <div class="volunteer-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Volunteer Programs Available</th>
+                                <th>Dates</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Sea Turtle Conservation</td>
+                                <td>
+                                    <div class="date-available available">10 Oct</div>
+                                    <div class="date-available">12 Oct</div>
+                                    <div class="date-available available">15 Oct</div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Coral Reef Restoration</td>
+                                <td>
+                                    <div class="date-available">18 Oct</div>
+                                    <div class="date-available available">20 Oct</div>
+                                    <div class="date-available">22 Oct</div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Plastic Reduction Initiatives</td>
+                                <td>
+                                    <div class="date-available available">25 Oct</div>
+                                    <div class="date-available">28 Oct</div>
+                                    <div class="date-available available">30 Oct</div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Underwater Monitoring/Diving</td>
+                                <td>
+                                    <div class="date-available">5 Nov</div>
+                                    <div class="date-available available">8 Nov</div>
+                                    <div class="date-available">10 Nov</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer style="position: relative;display: block;">
+        
+        
+        <div class="overlay"></div> 
+    
+        <table id="footer-table">
+        
+            <tr>
+    
+                <td>   
+    
+                    <div class="bottom-links">
+                        <a href="Editor'sPage_ST1.html">Editor's page Student 1</a>
+                        <a href="Editor'sPage_ST2.html">Editor's page Student 2</a>
+                        <a href="Editor'sPage_ST3.html">Editor's page Student 3</a>
+                        <a href="Editor'sPage_ST4.html">Editor's page Student 4</a> 
+                    </div>
+                </td>
+    
+                <td>
+                    <div style="font-size: large;" class="bottom-links">
+                        <a href="home.html">Home</a>
+                        <a href="TeamPage.html">About Us</a>
+                        <a href="volunteer.html">Volunteer</a>
+                        <a style="font-size: small; margin-top: 20px;" href="https://www.cabo-adventures.com/en/blog/are-whale-sharks-dangerous/">image by cabo-adventures.com</a>
+                        
+                    </div>
+    
+    
+                </td>
+                
+                <td>
+                    <div class="bottom-links">
+                        <a href="content_page_ST4.html">Above Page is made by kethmi</a>
+                        <a href="kethmi_info.html">Go to Profile</a>
+                        <a href="content_page_ST4.html">Go to Editor's Page</a>
+                    </div>
+                </td>
+                
+            </tr>
+            
+        </table>
+    </footer>
+</body>
+</html>

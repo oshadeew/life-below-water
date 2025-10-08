@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Volunteer - Life Below Water</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Ensures responsiveness -->
+    <link rel="stylesheet" href="Global_style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body { 
+            background-color: #B6CFD2;
+            font-family: 'Raleway', sans-serif;
+            padding: 20px;
+        }
+
+        .container-wrapper, .container-wrapper2 {
+            display: flex;
+            justify-content: center;
+            gap: 30px; 
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+            
+        }
+
+        .container {
+            background-color: rgba(83, 163, 173, 0.5);
+            padding: 20px;
+            text-align: center;
+            width: 100%;
+            max-width: 560px;
+            border-radius: 10px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.5s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            height: auto;
+            
+        }
+
+        .container img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: all 0.5s ease;
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            position: relative;
+            transition: all 0.5s ease;
+        }
+
+        .topic {
+            font-size: 30px;
+            font-weight: 700;
+            color: white;
+            margin: 15px 0;
+            transition: opacity 0.5s ease;
+        }
+
+        .button {
+            font-family: 'Pacifico', cursive;
+            font-size: 20px;
+            font-weight: 500;
+            border: none;
+            background-color: rgba(60, 167, 183, 0.6);
+            width: 400px;  
+            height: 60px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.5s ease, opacity 0.5s ease;
+            align-self: center;
+            position: relative;
+        }
+
+        .hidden-text {
+            position: absolute;
+            top: 35%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 22px;
+            font-weight: bold;
+            color: white;
+            text-align: center;
+            width: 80%;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease-in-out, visibility 0s linear 0.3s;
+            background: rgba(0, 0, 0, 0.3); 
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        /* Hover effect */
+        .container:hover img {
+            height: 450px;
+            object-fit: cover;
+            opacity: 0.5;
+        }
+
+        .container:hover .topic {
+            opacity: 0;
+        }
+
+        .container:hover .hidden-text {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .container:hover .button {
+            transform: translateY(-50px);
+        }
+
+        /* Responsive Design */
+        @media screen and (max-width: 768px) {
+            .container-wrapper, .container-wrapper2 {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .container {
+                width: 90%;
+            }
+
+            .topic {
+                font-size: 24px;
+            }
+
+            .button {
+                font-size: 18px;
+                height: 50px;
+            }
+        }
+
+        /* Style for View Reviews button */
+        .view-reviews-button {
+            font-family: 'Pacifico', cursive;
+            font-size: 30px;
+            font-weight: 500;
+            border: none;
+            background-color: rgba(60, 167, 183, 0.8);
+            width: 400px;  
+            height: 70px;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-top: 50px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            transition: transform 0.5s ease, opacity 0.5s ease;
+            margin-bottom: 20px;
+        }
+
+        .view-reviews-button:hover {
+            background-color: rgba(60, 167, 183, 1);
+        }
+
+        a{
+            text-decoration: none;
+        }
+
+    </style>
+</head>
+
+
+<body>
+    <nav class="navbar">
+        
+        <ul>
+            <li><img src="images/united-nations-white.png" style="float: left;height: 33px;" alt="united-nations-white.png"></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="Editor'sPage_ST2">About</a></li>
+            <li><a href="TeamPage.html">Editors</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+        </ul>
+    </nav>
+
+    <div class="container-wrapper">
+        <div class="container" style="margin-top: 50px;">
+            <img src="images/turtle.jpeg" alt="Sea Turtle Conservation">
+            <div class="hidden-text">
+                "Sea Turtle Conservation" </br> </br> Help protect endangered sea turtles! Join us in monitoring nesting sites, assisting with turtle rehabilitation, and raising awareness to ensure their survival. </br> The program spans several weeks, with different locations and times available. Choose the best dates for your schedule! </br> Exact dates: May 1st - May 20th &amp; August 1st - August 25th. Locations: All around the countries which have beaches.
+            </div>
+            <div class="content">
+                <h1 class="topic">SEA TURTLE <br> CONSERVATION</h1>
+                <a href="turtle_form.html"><button class="button">VOLUNTEER</button></a>
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="images/corals.webp" alt="Coral Reef Restoration">
+            <div class="hidden-text">
+                "Restore coral reefs and marine life" </br> </br> Join us in restoring vital coral reefs and protecting marine life! Volunteers will assist in coral planting, monitoring reef health, and supporting efforts to rehabilitate </br> marine ecosystems. </br> Program runs from June 15th - June 30th &amp; August 5th - August 15th in all the countries which have beaches. </br> Your efforts will help improve biodiversity & safeguard underwater ecosystems.
+            </div>
+            <div class="content">
+                <h1 class="topic">CORAL REEF <br> RESTORATION</h1>
+                <a href="coral_form.html"><button class="button">VOLUNTEER</button></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-wrapper2">
+        <div class="container">
+            <img src="images/cleanup.jpeg" alt="Plastic Reduction Initiatives">
+            <div class="hidden-text">
+                "Plastic Reduction Initiatives" </br> </br> Help combat ocean pollution by joining our plastic reduction initiatives! Volunteers will take part in beach cleanups, waste management awareness</br> campaigns, and recycling efforts to protect marine life</br> from plastic waste. </br> Dates: March 10th - March 18th &amp; July 10th - July 19th in  all the countries which have beaches. </br> Every action counts!
+            </div>
+            <div class="content">
+                <h1 class="topic">PLASTIC REDUCTION <br> INITIATIVES</h1>
+                <a href="plastic_form.html"><button class="button">VOLUNTEER</button></a>
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="images/diving.jpg" alt="Underwater Monitoring / Diving">
+            <div class="hidden-text">
+                "Underwater Monitoring/ Diving" </br> </br> Explore and protect marine ecosystems! Volunteers will work alongside marine conservation </br> experts to survey coral reefs, track marine species, and collect vital data for </br> research. </br> This program spans from April 4th - April 9th &amp; August 3rd - August 17th in all the counties which have beaches. </br> Get hands-on experience while contributing to marine biodiversity preservation!
+            </div>
+            <div class="content">
+                <h1 class="topic">UNDERWATER <br> MONITORING / DIVING</h1>
+                <a href="diving_form.html"><button class="button">VOLUNTEER</button></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- View Reviews Button at the Bottom -->
+    <a href="review.html"><button class="view-reviews-button">View Reviews</button></a>
+    <footer>
+        
+        
+        <div class="overlay"></div> 
+    
+        <table id="footer-table">
+        
+            <tr>
+    
+                <td>   
+    
+                    <div class="bottom-links">
+                        <a href="Editor'sPage_ST1.html">Editor's page Student 1</a>
+                        <a href="Editor'sPage_ST2.html">Editor's page Student 2</a>
+                        <a href="Editor'sPage_ST3.html">Editor's page Student 3</a>
+                        <a href="Editor'sPage_ST4.html">Editor's page Student 4</a> 
+                    </div>
+                </td>
+    
+                <td>
+                    <div style="font-size: large;" class="bottom-links">
+                        <a href="home.html">Home</a>
+                        <a href="TeamPage.html">About Us</a>
+                        <a href="volunteer.html">Volunteer</a>
+                        <a style="font-size: small; margin-top: 20px;" href="https://www.cabo-adventures.com/en/blog/are-whale-sharks-dangerous/">image by cabo-adventures.com</a>
+                        
+                    </div>
+    
+    
+                </td>
+                
+                <td>
+                    <div class="bottom-links">
+                        <a href="content_page_ST1.html">Above Page is made by oshadee</a>
+                        <a href="oshadee_info.html">Go to Profile</a>
+                        <a href="content_page_ST1.html">Go to Editor's Page</a>
+                    </div>
+                </td>
+                
+            </tr>
+            
+        </table>
+    </footer>
+
+</body>
+</html>

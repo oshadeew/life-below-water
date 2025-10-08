@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    
+    <head>
+
+        <meta charset="UTF-8">  
+        <title>Editor's Page Student 3</title>  <!--title in the browser tab-->
+        <link rel="icon" type="image/png"  href="images/icon-united-nations.png "> <!--icon in the browser tab-->
+        <link rel="stylesheet" href="Global_style.css">
+        
+
+
+    
+
+    <style>
+     
+        /*------------------- internal css for content page page --------------------------*/
+        html{
+            scroll-behavior: smooth;
+        }
+        .table_of_contents{
+            
+            
+            padding: 20px;
+            color: black;
+            margin: 5%;
+            border-radius: 20px;
+            border: 3px solid black;
+        }
+        .table_of_contents table{
+            width: 100%;
+            text-align: center;
+            border-collapse: separate;
+        }
+        .table_of_contents table a{
+            color: black;
+            font-size: large;
+            
+            
+        
+        }
+        
+        .table_of_contents a:hover{
+            color:aqua;
+            text-decoration: underline;
+            
+        }
+        .table_of_contents h2{
+            margin: 20px;
+            font-size: 2em;
+            text-decoration: underline;
+        }
+        .table_of_contents td{
+            padding: 10px;
+        }
+        .container{
+            background-color: black;
+            padding: 30px;
+            color: white;
+            margin-top: 5%;
+            margin-bottom: 5%;
+            margin-left: 10%;
+            margin-right: 10%;
+            border-radius: 20px;
+            
+            
+        }
+        .container table{
+            width: 100%;
+            
+        }
+        .container h2{
+            
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .container p{
+            font-size: large;
+            margin-bottom: 10px;
+        }
+        .container img{
+            object-fit: cover;
+            width: 700px;
+            height: 325px;
+        }
+
+        
+    </style>
+    </head>
+    <body>
+        
+    
+    <!--Navigathin bar-->
+    <nav class="navbar">
+        
+        <ul>
+            <li><img src="images/united-nations-white.png" style="float: left;height: 33px;" alt="united-nations-white.png"></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="Editor'sPage_ST3.html">About</a></li>
+            <li><a href="TeamPage.html">Editors</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="Feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+    <!--Navigathin bar ends here-->
+
+    <div class="table_of_contents">
+        <table>
+            <tr>
+                <th>
+                <h2>Student Details</h2>
+                </th>
+            </tr>
+            <tr style="font-size: 1.3em;">
+                <th>
+                <br>
+                R.B.S. Yuhansa
+                <br>
+                <br>
+                20231521
+                <br>
+                <br>
+                w2120191
+                <br>
+                <br>
+                Student 3
+                <br>
+                </th>
+
+            </tr>
+            <tr>
+            <tr>
+                <th>
+                <h2>Table of Contents</h2>
+                </th>
+            </tr>
+            <tr>
+                <td>
+                    <a href="#Team_Page">Team Page</a>
+                </td>   
+                
+            </tr>
+            <tr>
+                <td>     
+                    <a href="#Feedback_Form">Feedback Form</a>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <a href="Content_Page">Content Page - Overfishing</a>
+                </td>
+            </tr>
+            
+            
+        </table>
+    </div>
+
+    <div class="container" id="Team_Page">
+        <table>
+            <tr>
+                <th>
+                    <h2>Team Page</h2>
+                </th>
+            </tr>
+            <tr>
+                <td>
+                    <p>The Team Page introduces the talented individuals behind the project, showcasing their roles and contributions. It features custom avatars, names, and a "See More" button that reveals additional details about each team member, such as their tasks and responsibilities. The page incorporates interactive elements like hover effects, expandable information, and a sleek glow effect around avatars, providing an engaging and modern user experience. Designed to be fully responsive, the page adapts seamlessly across devices, ensuring accessibility and usability for all users.</p>
+                </td>
+            </tr>
+            
+            <tr>
+                <td>
+                    <p><b>Validation Report:<b>
+                        <ul>
+                        <li>HTML Validation<br> The HTML code for the Team Page was validated using the W3C Markup Validation Service. Initially, there were minor issues, such as missing alt attributes for images and improper nesting of elements. These were corrected to ensure compliance with HTML5 standards.</li><br>
+                        <li>CSS Validation: <br> The CSS code was validated using the W3C CSS Validation Service. A few warnings were flagged, such as the use of # in color codes without six digits (e.g., #021a47 is valid, but #021a4 would not be). These were resolved to ensure clean and error-free CSS.</li><br>
+                        <li>Glassmorphism Effect:<br> The content is placed inside a .glassmorphism div, which is styled with a semi-transparent background (rgba(255, 255, 255, 0.1);) and a blur effect applied to the background using backdrop-filter: blur(10px);. This creates a modern glass-like effect, making the content stand out against the video.</li><br>
+                        <li>Text Styling:<br> The title "Life Below Water" is styled with a larger font size (font-size: 45px;) and centered using absolute positioning. The mission and team member information use the Raleway font and are positioned with padding and margins to ensure readability and proper alignment within the container.</li><br>
+                        </ul>
+                        </p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p><b>Challenges and Learnings:<b>
+                        <ul>
+                        <li>One challenge was ensuring the hover effects (e.g., avatar scaling and glow) worked seamlessly across different browsers.</li><br>
+                        <li>Another challenge was linking to user profiles. Each "See More" button is designed to redirect users to individual profile pages (e.g., Oshadee info.html). Ensuring these links were correctly implemented and functional required careful testing, especially to avoid broken links or incorrect file paths.</li><br>
+                        <li>Using proper tags with alt attributes made the page more inclusive and easier for screen reader users to navigate.</li><br>
+                        
+                        </ul>
+                        </p>
+                </td>
+            </tr>
+            <td>
+                <p>validation:<br>
+                    </p>
+                <img src="images/validation_team_page.png" alt="validation_team.png">
+            </td>
+            
+        </table>
+
+    </div>
+
+    <div class="container" id="Feedback_Form">
+        <table>
+            <tr>
+                <th>
+                    <h2>Feedback Form</h2>
+                </th>
+            </tr>
+            <tr>
+                <td>
+                    <p>The Feedback Form is designed to collect user feedback through an interactive and visually appealing interface. It features a glass-like background, a starfish rating system, and various input fields for personal details, feedback, and preferences. The form is structured into sections for clarity and includes validation to ensure accurate data submission.</p>
+                </td>
+            </tr>
+            
+            <tr>
+                <td>
+                    <p><b>Validation Report:<b>
+                        <ul>
+                        <li>HTML Validation:<br> Minor issues like missing alt attributes and improper nesting were resolved to ensure compliance with HTML5 standards.</li><br>
+                        </ul>
+                        </p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p><b>Challenges and Learnings:<b>
+                        <ul>
+                        <li>Implementing the glass-like effect for the form container while maintaining readability.</li><br>
+                        <li>Creating a responsive and interactive starfish rating system with hover and selection effects and drawing all the starfish reactions by myself.</li><br>
+                        <li>Ensuring all form fields are validated and provide clear feedback to users.</li><br>
+                        
+                        </ul>
+                        </p>
+                </td>
+            </tr>
+            <td>
+                <p>validation:<br>
+                    </p>
+                <img src="images/validation_Feedback.png" alt="validation_feedback.png">
+            </td>
+            
+        </table>
+    </div>
+
+
+    <div class="container" id="Content_Page">
+        <table>
+            <tr>
+                <th>
+                    <h2>Content Page–Overfishing</h2>
+                </th>
+            </tr>
+            <tr>
+                <td>
+                    <p>The Content Page educates users about overfishing, covering its causes, effects, and solutions. It features a hero section, a responsive grid layout for content cards, and a call-to-action section to encourage user involvement.</p>
+                </td>
+            </tr>
+            
+            <tr>
+                <td>
+                    <p><b>Validation Report:<b>
+                        <ul>
+                        <li>HTML Validation:<br> Minor issues like missing alt attributes and improper nesting were resolved to ensure compliance with HTML5 standards.</li><br>
+                        </ul>
+                        </p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p><b>Challenges and Learnings:<b>
+                        <ul>
+                        <li>Ensuring the grid layout was responsive and consistent across devices.</li><br>
+                        <li>Implementing the hero section with a scalable background image.</li><br>
+                        <li>Ensuring the hover effects.</li><br>
+                        
+                        </ul>
+                        </p>
+                </td>
+            </tr>
+            <td>
+                <p>validation:<br>
+                    </p>
+                <img src="images/validation_contet_page_ST3.png" alt="validation_content_page.png">
+            </td>
+            
+        </table>
+    </div>
+
+
+
+    
+
+
+
+
+
+
+    
+
+    <footer>
+        
+        
+        <div class="overlay"></div> 
+    
+        <table id="footer-table">
+        
+            <tr>
+    
+                <td>   
+    
+                    <div class="bottom-links">
+                        <a href="Editor'sPage_ST1.html">Editor's page Student 1</a>
+                        <a href="Editor'sPage_ST2.html">Editor's page Student 2</a>
+                        <a href="Editor'sPage_ST3.html">Editor's page Student 3</a>
+                        <a href="Editor'sPage_ST4.html">Editor's page Student 4</a> 
+                    </div>
+                </td>
+    
+                <td>
+                    <div style="font-size: large;" class="bottom-links">
+                        <a href="home.html">Home</a>
+                        <a href="TeamPage.html">About Us</a>
+                        <a href="volunteer.html">Volunteer</a>
+                        <a style="font-size: small; margin-top: 20px;" href="https://www.cabo-adventures.com/en/blog/are-whale-sharks-dangerous/">image by cabo-adventures.com</a>
+                        
+                    </div>
+    
+    
+                </td>
+                
+                <td>
+                    <div class="bottom-links">
+                        <a href="content_page_ST2.html">Above Page is made by senadi</a>
+                        <a href="senadi_info.html">Go to Profile</a>
+                        <a href="content_page_ST2.html">Go to Editor's Page</a>
+                    </div>
+                </td>
+                
+            </tr>
+            
+        </table>
+    </footer>
+
+
+
+
+
+
+
+
+    </body>
+
+</html>

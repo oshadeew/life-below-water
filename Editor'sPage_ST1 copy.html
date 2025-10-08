@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    
+    <head>
+
+        <meta charset="UTF-8">  
+        <title>Editor's Page Student 1</title>  <!--title in the browser tab-->
+        <link rel="icon" type="image/png"  href="images/icon-united-nations.png "> <!--icon in the browser tab-->
+        <link rel="stylesheet" href="Global_style.css">
+        
+
+
+    
+
+    <style>
+     
+        /*------------------- internal css for content page page --------------------------*/
+        html{
+            scroll-behavior: smooth;
+        }
+        .table_of_contents{
+            
+            
+            padding: 20px;
+            color: black;
+            margin: 5%;
+            border-radius: 20px;
+            border: 3px solid black;
+        }
+        .table_of_contents table{
+            width: 100%;
+            text-align: center;
+            border-collapse: separate;
+        }
+        .table_of_contents table a{
+            color: black;
+            font-size: large;
+            
+            
+        
+        }
+        
+        .table_of_contents a:hover{
+            color:aqua;
+            text-decoration: underline;
+            
+        }
+        .table_of_contents h2{
+            margin: 20px;
+            font-size: 2em;
+            text-decoration: underline;
+        }
+        .table_of_contents td{
+            padding: 10px;
+        }
+        .container{
+            background-color: black;
+            padding: 30px;
+            color: white;
+            margin-top: 5%;
+            margin-bottom: 5%;
+            margin-left: 10%;
+            margin-right: 10%;
+            border-radius: 20px;
+            
+            
+        }
+        .container table{
+            width: 100%;
+            
+        }
+        .container h2{
+            
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .container p{
+            font-size: large;
+            margin-bottom: 10px;
+        }
+        .container img{
+            object-fit: cover;
+            width: 500px;
+            height: 325px;
+        }
+
+        
+    </style>
+    </head>
+    <body>
+        
+    
+    <!--Navigathin bar-->
+    <nav class="navbar">
+        
+        <ul>
+            <li><img src="images/united-nations-white.png" style="float: left;height: 33px;" alt="united-nations-white.png"></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="Editor'sPage_ST1.html">About</a></li>
+            <li><a href="TeamPage.html">Editors</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="Feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+    <!--Navigathin bar ends here-->
+
+    <div class="table_of_contents">
+        <table>
+            <tr>
+                <th>
+                <h2>Student Details</h2>
+                </th>
+            </tr>
+            <tr style="font-size: 1.3em;">
+                <th>
+                <br>
+                Oshadee Bindiya
+                <br>
+                <br>
+                20231569
+                <br>
+                <br>
+                W2120194
+                <br>
+                <br>
+                Student 1
+                <br>
+                </th>
+
+            </tr>
+            <tr>
+            <tr>
+                <th>
+                <h2>Table of Contents</h2>
+                </th>
+            </tr>
+            <tr>
+                <td>
+                    <a href="#Splash_screen">Splash screen</a>
+                </td>   
+                
+            </tr>
+            <tr>
+                <td>     
+                    <a href="#Volunteer_Page">Volunteer Page</a>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <a href="#Volunteer_Form">Volunteer Form 1,2,3,4</a>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <a href="#Reviews_and_Feedback_form">Reviews and Feedback form</a>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <a href="#Content_Page">Content Page</a>
+                </td>
+            </tr>
+            
+        </table>
+    </div>
+
+    <div class="container" id="Splash_screen">
+        <table>
+            <tr>
+                <th>
+                    <h2>Splash screen</h2>
+                </th>
+            </tr>
+            <tr>
+                <td>
+                    <p>The Splash Screen serves as the introductory page of the website, designed to make a visually engaging first impression. It is the first screen users encounter, displaying key
+                         information or branding before they are directed to the main content of the website.</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p>This Splash Screen is created to represent the theme of "Life Below Water," featuring a background video with underwater
+                         footage and an engaging message that introduces the project and team. </p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p><b>Format:</b><br>
+                        The Splash Screen consists of a full-screen background video that plays automatically, with the content centered in a glassmorphism-styled container. The background video is set to loop and autoplay.
+                        
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p><b>CSS:<b>
+                        <ul>
+                        <li>Full-Screen Layout:<br> The body is styled with height: 100vh; to make it take up the full viewport height, ensuring the content fills the screen. Flexbox (display: flex; justify-content: center; align-items: center;) is used to center the content both vertically and horizontally.</li><br>
+                        <li>Background Video:<br> The video element is absolutely positioned with width: 100%; height: 100%; and uses object-fit: cover; to ensure the video covers the entire background without distorting its aspect ratio.</li><br>
+                        <li>Glassmorphism Effect:<br> The content is placed inside a .glassmorphism div, which is styled with a semi-transparent background (rgba(255, 255, 255, 0.1);) and a blur effect applied to the background using backdrop-filter: blur(10px);. This creates a modern glass-like effect, making the content stand out against the video.</li><br>
+                        <li>Text Styling:<br> The title "Life Below Water" is styled with a larger font size (font-size: 45px;) and centered using absolute positioning. The mission and team member information use the Raleway font and are positioned with padding and margins to ensure readability and proper alignment within the container.</li><br>
+                        </ul>
+                        </p>
+                </td>
+            </tr>
+            <td>
+                <p>validation:<br>
+                    </p>
+                <img src="images/validation_Splash_screen.jpeg" alt="validation_home.png">
+            </td>
+            
+        </table>
+
+    </div>
+
+
+    <div class="container" id="Volunteer_Page">
+        <table>
+            <tr>
+                <th>
+                    <h2>Volunteer Page</h2>
+                </th>
+            </tr>
+            <tr>
+                <td>
+                    <p><b>Volunteer Page Content:</b><br><br>
+                        The "Volunteer - Life Below Water" page is designed to encourage users to volunteer for various marine conservation projects. The page highlights four key conservation programs: Sea Turtle Conservation, Coral Reef Restoration, Plastic Reduction Initiatives, and Underwater Monitoring/Diving. Each program is presented with a visually engaging image, a brief description, and a call-to-action button to volunteer.
+                        </p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p><b>Format:</b> <br><br>The page is organized into flexible containers that adapt to different screen sizes, displaying
+                         two containers per row on larger screens and stacking them on smaller ones. Each container features a background image, a description of the program, and a prominent volunteer button. The page also includes a "View Reviews" button at the bottom to redirect users to a reviews page.</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p>
+                        <b>CSS:<br><br>
+                        <ul>
+                            <li>Layout and Flexbox:<br> The page uses flexbox to ensure a responsive design. The .container-wrapper and .container-wrapper2 elements wrap the individual container has a maximum width (max-width: 560px;) and takes up full width on mobile.</li><br>
+                            <li>Container Styling:<br> Each .container has a semi-transparent background (rgba(83, 163, 173, 0.5);) and rounded corners (border-radius: 10px;). The containers also feature smooth transition effects, including changes to the image size, text opacity, and button movement on hover.</li><br>
+                            <li>Hover Effects:<br> The images within each container have a hover effect where their height increases and opacity is reduced to highlight the hidden text. The text (.hidden-text) is initially invisible and appears on hover with a smooth fade-in effect. The topic text (.topic) fades out on hover to enhance readability.</li><br>
+                            <li>Buttons:<br> The buttons have a stylish, rounded appearance with a font-family: 'Pacifico', cursive; for a casual, inviting look. The hover effect on buttons includes smooth transformations and opacity changes to provide interactive feedback. The volunteer buttons link to separate forms for each program.</li><br>
+                            <li>Mobile Responsiveness: <br>On screens smaller than 768px, the layout adapts by stacking the containers vertically and adjusting the text size for better readability. The buttons also adjust in size to maintain a comfortable click area.</li><br>
+                        </ul>
+                        </b>
+                    </p>
+                </td>
+            </tr>
+            
+            <tr>
+                <td>
+                    <p>validation:<br>
+                        </p>
+                    <img src="images/validation_volunteer.jpeg" alt="validation_home.png">
+                </td>
+            </tr>
+        </table>
+
+    </div>
+
+
+
+    <div class="container" id="Volunteer_Form">
+        <table>
+            <tr>
+                <th>
+                    <h2>Volunteer Form 1,2,3,4</h2>
+                </th>
+            </tr>
+            <tr>
+                <td>
+                    <p>The “Volunteer for Sea Turtle Conservation”, “Volunteer for Coral Reef Restoration”, “Volunteer for Plastic Reduction Initiatives”, “Underwater Monitoring/Diving” pages are designed to gather volunteer information for those interested in participating in turtle conservation, coral reef restoration, plastic reduction activities, underwater diving and monitoring projects. It features a form with several input fields that allow users to submit their details, such as name, email, country, preferred dates, and a reason for volunteering.</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p><b>Format:</b><br><br>
+                        The page has a clean and simple layout with a form centered within a container that has a slight transparency, allowing the background color to subtly show through. The form is highly user-friendly, with clear labels and input fields for easy data entry. Additionally, dynamic checkboxes are generated for selecting specific dates during the months of May and August.
+                        </p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p>
+                        <b>CSS:<br><br>
+                        <ul>
+                            <li>Layout and Alignment: <br> The body is styled using flexbox to center the form container on the page. It uses justify-content: center; align-items: flex-start; to align the form towards the top of the screen while maintaining horizontal centering.</li><br>
+                            <li>Form Container:<br> The .form-container class styles the form with a semi-transparent white background (rgba(255, 255, 255, 0.8);) and rounded corners (border-radius: 10px;). It also adds a subtle shadow (box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);) to give the form a lifted appearance.</li><br>
+                            <li>Input Fields: <br>All form elements (inputs, textareas, labels, and select) are styled with a consistent width, padding, and margin to ensure a neat and uniform appearance. The box-sizing: border-box; property ensures that padding is included inside the width, preventing overflow.</li><br>
+                            <li>Date Options: <br>The date options for both May and August are dynamically generated using JavaScript. Each date is presented as a checkbox with a corresponding label. The .date-options class styles the date containers with a maximum height and scroll functionality, making them user-friendly and compact.</li><br>
+                            <li>Modal: <br>A modal is used to confirm the successful form submission. The modal is hidden by default and displayed when the form is successfully submitted. It appears with a dark semi-transparent overlay (background: rgba(0, 0, 0, 0.5);) and contains a success message and a close button.</li><br>
+                        </ul>
+                        </b>
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p>
+                        <b>JavaScript:<br><br>
+                        <ul>
+                            <li>Dynamic Date Generation:  <br> The generateDateCheckboxes function generates checkboxes for selecting specific dates in May and August. It dynamically creates the checkboxes within the respective containers (#may-dates and #august-dates), allowing users to select multiple dates.</li><br>
+                            <li>Form Submission: <br> Upon submitting the form, the form data is prevented from being sent to a server (via event.preventDefault()). Instead, a modal appears, confirming the successful submission of the volunteer information. The form is then reset for a new submission.</li><br>
+                        </ul>
+                        </b>
+                    </p>
+                </td>
+            </tr>
+            
+            <tr>
+                <td>
+                    <p>validation:<br>
+                        </p>
+                    <img src="images/validation_volunteer_form.jpeg" alt="validation_home.png">
+                </td>
+            </tr>
+        </table>
+        
+
+    </div>
+
+    <div class="container" id="#Reviews_and_Feedback_form">
+        <table>
+            <tr>
+                <th>
+                    <h2>Reviews and Feedback form</h2>
+                </th>
+            </tr>
+            <tr>
+                <td>
+                    <p>The page features a modern, interactive interface for displaying and submitting volunteer feedback for the "Life Below Water" initiative. It combines user-friendly reviews, dynamic rating options.</p>
+                </td>
+            </tr>
+            
+            <tr>
+                <td>
+                    <p>
+                        <b>CSS:<br><br>
+                        <ul>
+                            <li>Layout and Alignment:  <br> The layout is straightforward, with a clean background color of #B6CFD2, giving the page a calm, nature-inspired theme. The reviews section and feedback form are centrally aligned on the page with appropriate margins and padding.</li><br>
+                            <li>Reviews Section:<br> Each review is displayed in a card-like format with a background color of rgba(83, 163, 173, 0.5), offering a semi-transparent effect. The text inside the reviews is clearly separated with proper headings.</li><br>
+                            <li>Progress Circle: <br>A circular progress bar at the top of the reviews section visually represents the average rating. The circle has a dynamic stroke-dasharray that updates based on the selected rating, adding an interactive element to the page.</li><br>
+                            <li>Feedback Form:  <br>The feedback form is styled with a white background and rounded corners. The form includes a large text area for entering a review, and several emoji rating buttons that change the background color when selected. The submit and cancel buttons are clearly differentiated using color coding, making it easy for the user to interact with.</li><br>
+                            <li>Interactive Elements:  <br>The rating system is intuitive, with clickable emoji buttons ranging from "angry" to "very happy." The selected emoji is highlighted in a distinct color (#3ca7b7).</li><br>
+                        </ul>
+                        </b>
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p>
+                        <b>JavaScript:<br><br>
+                        <ul>
+                            <li>Rating Circle Update:  <br> When a user selects an emoji, the circle's progress bar dynamically updates to reflect the chosen rating. This function uses the stroke-dasharray property to adjust the circle's filled portion based on the rating selected (from 1 to 5).</li><br>
+                            <li>Form Submission: <br> Upon submitting the feedback, a success message appears, notifying the user that their review has been successfully submitted. The form automatically resets after a brief timeout.</li><br>
+                            <li>Emoji Selection:  <br> The JavaScript adds interactivity to the emoji buttons. Clicking on an emoji toggles its selection, ensuring that only one rating can be active at a time. This system also includes functionality for clearing the selection, providing flexibility to the user.</li><br>
+                            <li>Cancel Feedback: <br> The cancel button resets the entire form, clearing the text area and deselecting any chosen rating, ensuring that users can easily start over if needed.</li><br>
+                        </ul>
+                        </b>
+                    </p>
+                </td>
+            </tr>
+            
+            <tr>
+                <td>
+                    <p>validation:<br>
+                        </p>
+                    <img src="images/validation_Reviews_and_Feedback_form.png" alt="validation_home.png">
+                </td>
+            </tr>
+        </table>
+        
+
+    </div>
+
+    <div class="container" id="Content_Page">
+        <table>
+            <tr>
+                <th>
+                    <h2>Content Page</h2>
+                </th>
+            </tr>
+            <tr>
+                <td>
+                    <p>The "Coral Reef Deterioration - Life Below Water" webpage is designed to inform users about the critical issue of coral reef deterioration and the need for conservation efforts. The page is visually appealing, with sections dedicated to the causes, consequences, and solutions of coral reef deterioration, as well as a call-to-action for visitors to get involved.</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p><b>Format:</b> <br><br>The page has a clean and structured layout, with a hero section at the top featuring a background image of coral reefs and a prominent title. The content sections are displayed in a grid layout, providing easy access to key information about the issue. Each section has cards with hover effects for interactive engagement. A call-to-action section encourages users to take action, and the page also includes a "Go to Top" button for easy navigation.</p>
+                </td>
+            </tr>
+            
+            <tr>
+                <td>
+                    <p>
+                        <b>CSS:<br><br>
+                        <ul>
+                            <li>Global Styling:  <br> The body is styled with a dark blue background, white text, and the 'Poppins' font for readability. The page uses a consistent line-height for better text spacing and readability.</li><br>
+                            <li>Hero Section: <br> The hero section uses a background image of coral reefs and centers the title "Coral Reef Deterioration: A Threat to Our Oceans" on the page with a text shadow effect to enhance visibility. It is styled to be responsive, so the background image adjusts according to screen size.</li><br>
+                            </ul>
+                        </b>
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p>
+                        <b>Content Sections:<br><br>
+                        <ul>
+                            <li>Content Layout:   <br> The content sections, such as "Causes for Coral Reef Deterioration," "Consequences of Coral Reef Deterioration," and "Solutions to Coral Reef Deterioration," use a grid layout with two columns. This layout is designed to display each topic in a clean, organized manner. Each section has a background color and shadow effect to create depth.</li><br>
+                            <li>Cards:  <br> The individual cards within each section are styled with a hover effect that elevates the card slightly and adds a subtle shadow. </li><br>
+                            </ul>
+                        </b>
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p><b>Call to Action Section:</b> <br><br>The "Take Action" section has a light blue background with white text. It includes a clear "Get Involved" button that changes color when hovered over.</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p><b>•	Go to Top Button: </b> <br><br>The fixed "Go to Top" button is placed in the bottom-right corner, allowing users to quickly return to the top of the page. The button is styled with a light blue color that changes to a darker shade when hovered over.</p>
+                </td>
+            </tr>
+            
+            <tr>
+                <td>
+                    <p>validation:<br>
+                        </p>
+                    <img src="images/validation_content_page_ST1.png" alt="validation_home.png">
+                </td>
+            </tr>
+        </table>
+        
+
+    </div>
+
+
+
+
+
+
+
+
+    
+
+    <footer>
+        
+        
+        <div class="overlay"></div> 
+    
+        <table id="footer-table">
+        
+            <tr>
+    
+                <td>   
+    
+                    <div class="bottom-links">
+                        <a href="Editor'sPage_ST1.html">Editor's page Student 1</a>
+                        <a href="Editor'sPage_ST2.html">Editor's page Student 2</a>
+                        <a href="Editor'sPage_ST3.html">Editor's page Student 3</a>
+                        <a href="Editor'sPage_ST4.html">Editor's page Student 4</a> 
+                    </div>
+                </td>
+    
+                <td>
+                    <div style="font-size: large;" class="bottom-links">
+                        <a href="home.html">Home</a>
+                        <a href="TeamPage.html">About Us</a>
+                        <a href="volunteer.html">Volunteer</a>
+                        <a style="font-size: small; margin-top: 20px;" href="https://www.cabo-adventures.com/en/blog/are-whale-sharks-dangerous/">image by cabo-adventures.com</a>
+                        
+                    </div>
+    
+    
+                </td>
+                
+                <td>
+                    <div class="bottom-links">
+                        <a href="content_page_ST2.html">Above Page is made by oshadee</a>
+                        <a href="oshadee_info.html">Go to Profile</a>
+                        <a href="content_page_ST2.html">Go to Editor's Page</a>
+                    </div>
+                </td>
+                
+            </tr>
+            
+        </table>
+    </footer>
+
+
+
+
+
+
+
+    </body>
+
+</html>

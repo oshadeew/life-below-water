@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overfishing - Life Below Water</title>
+    <link rel="icon" type="image/png"  href="images/icon-united-nations.png"> <!--icon in the browser tab-->
+    <link rel="stylesheet" href="Global_style.css">
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #021a47; 
+            color: #ffffff; 
+            line-height: 1.6;
+        }
+        h1{
+            font-family: 'Poppins', sans-serif;
+            text-transform: capitalize;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1, h2, h3 {
+            color: #ffffff; 
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 500px;
+            background: url('https://images.pexels.com/photos/12741961/pexels-photo-12741961.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Intro Paragraph */
+        .intro {
+            text-align: center;
+            margin: 40px auto;
+            max-width: 800px;
+            font-size: 1.1em;
+            color: #ffffff;
+            line-height: 1.8;
+        }
+
+        /* Content Sections */
+        .content-section {
+            margin: 40px 0;
+            padding: 20px;
+            background: #445d80; 
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            color: #03163a; /* Dark text */
+        }
+
+        .content-section h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #021a47; 
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2 columns */
+            gap: 20px; /* Space between cards */
+        }
+
+        .content-card {
+            background: #acbbca; 
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            color: #021a47; 
+        }
+
+        .content-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .content-card h3 {
+            margin: 15px 0 10px;
+            font-size: 1.3em;
+            color: #021a47; 
+        }
+
+        .content-card p {
+            font-size: 0.9em;
+            color: #021a47; 
+        }
+
+        /* Call to Action Section */
+        .cta-section {
+            text-align: center;
+            margin: 40px 0;
+            padding: 40px 20px;
+            background: #02354f; 
+            color: #ffffff; 
+            border-radius: 10px;
+        }
+
+        .cta-section h2 {
+            margin-bottom: 20px;
+        }
+
+        .cta-section a {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #021a47; 
+            color: #ffffff; 
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            transition: background 0.3s ease;
+        }
+
+        .cta-section a:hover {
+            background: #0b93d2; /* Lighter blue on hover */
+        }
+
+        /* Go to Top Button */
+        .go-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #66ccff; 
+            color: #021a47; 
+            padding: 10px 15px;
+            border-radius: 50%;
+            font-size: 1.2em;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transition: background 0.3s ease;
+        }
+
+        .go-to-top:hover {
+            background: #0b93d2; 
+        }
+
+        
+    </style>
+</head>
+
+<body>
+    <!--Navigathin bar-->
+    <nav class="navbar">
+        
+        <ul>
+            <li><img src="images/united-nations-white.png" style="float: left;height: 33px;" alt="united-nations-white.png"></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="Editor'sPage_ST3.html">About</a></li>
+            <li><a href="TeamPage.html">Editors</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="Feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+    <!--Navigathin bar ends here-->
+    <!-- Hero Section -->
+    <div class="hero">
+        <div>
+            <h1>Overfishing: A Threat to Our Oceans</h1>
+        </div>
+    </div>
+
+    <!-- Intro Paragraph -->
+    <div class="container">
+        <div class="intro">
+            <p>
+                Overfishing is one of the most significant threats to marine ecosystems today. 
+                It disrupts the balance of ocean life, endangers species, and impacts millions 
+                of people who depend on the ocean for their livelihoods. This page explores the 
+                causes, effects, and solutions to overfishing, aiming to raise awareness and 
+                inspire action to protect our oceans.
+            </p>
+        </div>
+    </div>
+
+    <!-- Causes of Overfishing Section -->
+    <div class="container">
+        <div id="causes" class="content-section">
+            <h2>Key Factors for Overfishing</h2>
+            <div class="content-grid">
+                <div class="content-card">
+                    <h3>High Demand for Seafood</h3>
+                    <p>As the global population grows, so does the demand for fish and seafood. 
+                        This leads to excessive fishing to meet market needs, often at an unsustainable rate.</p>
+                </div>
+                <div class="content-card">
+                    <h3>Advanced Fishing Technologies</h3>
+                    <p>Modern fishing methods, like large trawlers, sonar tracking, and deep-sea nets, 
+                        allow fish to be caught faster than they can reproduce. This results in the rapid depletion of fish populations.</p>
+                </div>
+                <div class="content-card">
+                    <h3>Poor Fisheries Management</h3>
+                    <p>Many fishing operations violate laws by catching fish in protected areas, exceeding quotas, 
+                        or misreporting their catch. This unmonitored fishing worsens the crisis and threatens marine biodiversity.</p>
+                </div>
+                <div class="content-card">
+                    <h3>Illegal, Unreported, and Unregulated (IUU) Fishing</h3>
+                    <p>Many fishing operations violate laws by catching fish in protected areas, exceeding quotas, or 
+                        misreporting their catch. This unmonitored fishing worsens the crisis and threatens marine biodiversity.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Effects of Overfishing Section -->
+        <div id="effects" class="content-section">
+            <h2>Consequences of Overfishing</h2>
+            <div class="content-grid">
+                <div class="content-card">
+                    <h3>Depleted Fish Populations</h3>
+                    <p>Popular species like tuna, cod, and shrimp are facing population collapse, leading to imminent extinctions and disrupted marine ecosystems.</p>
+                </div>
+                <div class="content-card">
+                    <h3>Habitat Destruction & Bycatch</h3>
+                    <p>Trawling and large nets damage coral reefs and seafloor habitats. Bycatch kills millions of non-target species like sea turtles and dolphins.</p>
+                </div>
+                <div class="content-card">
+                    <h3>Food and Economic Instability</h3>
+                    <p>Weak regulations result in overfishing, depleting fish stocks vital for food and income. Coastal communities suffer job losses and decreased food availability.</p>
+                </div>
+                <div class="content-card">
+                    <h3>Loss of Marine Resources & Economic Damage</h3>
+                    <p>Illegal fishing operations cost legal fisheries billions and contribute to overfishing endangered species, worsening biodiversity loss.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Solutions to Overfishing Section -->
+        <div id="solutions" class="content-section">
+            <h2>Solutions to Overfishing</h2>
+            <ul>
+                <li>
+                    <h3>Choose Sustainable Seafood</h3>
+                    <p>Look for MSC or ASC-certified seafood to ensure you are supporting sustainable fishing practices. 
+                        You can also reduce your seafood consumption or try plant-based alternatives to lessen the impact on marine life.</p>
+                </li>
+                <li>
+                    <h3>Reduce Plastic Use</h3>
+                    <p>By using reusable bags, bottles, and containers, you can help prevent plastic pollution from entering the oceans and harming marine creatures.</p>
+                </li>
+                <li>
+                    <h3>Support Marine Conservation</h3>
+                    <p>Donate to or volunteer with organizations dedicated to ocean protection. You can also sign petitions that advocate for stronger fishing regulations to preserve marine ecosystems.</p>
+                </li>
+                <li>
+                    <h3>Spread Awareness</h3>
+                    <p>Educate others about the importance of overfishing and responsible seafood choices. Sharing information on social media can inspire others to take action for the health of our oceans.</p>
+                </li>
+                <li>
+                    <h3>Reduce Your Carbon Footprint</h3>
+                    <p>By using public transport, cycling, or walking instead of driving, you can reduce carbon emissions. Supporting clean energy initiatives and 
+                        climate-friendly policies also helps protect the environment.</p>
+                </li>
+                <li>
+                    <h3>Avoid Buying Marine Animal Products</h3>
+                    <p>Refrain from purchasing souvenirs made from coral, shark teeth, or turtle shells to avoid contributing to the exploitation of marine animals.</p>
+                </li>
+            </ul>
+        </div>
+        
+
+        <!-- Call to Action Section -->
+        <div id="cta" class="cta-section">
+            <h2>Take Action Against Overfishing</h2>
+            <p>Join the movement to protect our oceans and ensure sustainable fishing practices.</p>
+            <a href="#">Get Involved</a>
+        </div>
+    </div>
+
+    <!-- Go to Top Button -->
+    <a href="#" class="go-to-top">↑</a>
+
+    <footer>
+        
+        
+        <div class="overlay"></div> 
+    
+        <table id="footer-table">
+        
+            <tr>
+    
+                <td>   
+    
+                    <div class="bottom-links">
+                        <a href="Editor'sPage_ST1.html">Editor's page Student 1</a>
+                        <a href="Editor'sPage_ST2.html">Editor's page Student 2</a>
+                        <a href="Editor'sPage_ST3.html">Editor's page Student 3</a>
+                        <a href="Editor'sPage_ST4.html">Editor's page Student 4</a> 
+                    </div>
+                </td>
+    
+                <td>
+                    <div style="font-size: large;" class="bottom-links">
+                        <a href="home.html">Home</a>
+                        <a href="TeamPage.html">About Us</a>
+                        <a href="volunteer.html">Volunteer</a>
+                        <a style="font-size: small; margin-top: 20px;" href="https://www.cabo-adventures.com/en/blog/are-whale-sharks-dangerous/">image by cabo-adventures.com</a>
+                        
+                    </div>
+    
+    
+                </td>
+                
+                <td>
+                    <div class="bottom-links">
+                        <a href="content_page_ST2.html">Above Page is made by senadi</a>
+                        <a href="senadi_info.html">Go to Profile</a>
+                        <a href="content_page_ST3.html">Go to Editor's Page</a>
+                    </div>
+                </td>
+                
+            </tr>
+            
+        </table>
+    </footer>
+</body>
+</html>

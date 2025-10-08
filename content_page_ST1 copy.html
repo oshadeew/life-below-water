@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coral Reef Deterioration - Life Below Water</title>
+    <link rel="stylesheet" href="Global_style.css">
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #021a47; /* Dark blue background */
+            color: #ffffff; /* White text */
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1{
+            font:'Poppins', sans-serif;
+        }
+
+        h1, h2, h3 {
+            color: #ffffff; 
+        } 
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 500px;
+            background: url('images/c15.jpg') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Intro Paragraph */
+        .intro {
+            text-align: center;
+            margin: 40px auto;
+            max-width: 800px;
+            font-size: 1.1em;
+            color: #ffffff;
+            line-height: 1.8;
+        }
+
+        /* Content Sections */
+        .content-section {
+            margin: 40px 0;
+            padding: 20px;
+            background: #677d9c; 
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            color: #333; /* Dark text */
+        }
+
+        .content-section h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #021a47; 
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2 columns */
+            gap: 20px; /* Space between cards */
+        }
+
+        .content-card {
+            background: #acbbca; 
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            color: #021a47; 
+        }
+
+        .content-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .content-card h3 {
+            margin: 15px 0 10px;
+            font-size: 1.3em;
+            color: #021a47; /* Dark blue for headings */
+        }
+
+        .content-card p {
+            font-size: 0.9em;
+            color: #555; /* Gray text */
+        }
+
+        /* Call to Action Section */
+        .cta-section {
+            text-align: center;
+            margin: 40px 0;
+            padding: 40px 20px;
+            background: #02354f; /* Light blue background */
+            color: #ffffff; /* White text */
+            border-radius: 10px;
+        }
+
+        .cta-section h2 {
+            margin-bottom: 20px;
+        }
+
+        .cta-section a {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #021a47; /* Dark blue button */
+            color: #ffffff; /* White text */
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            transition: background 0.3s ease;
+        }
+
+        .cta-section a:hover {
+            background: #0b93d2; /* Lighter blue on hover */
+        }
+
+        /* Go to Top Button */
+        .go-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #66ccff; /* Light blue */
+            color: #021a47; /* Dark blue text */
+            padding: 10px 15px;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 1.2em;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transition: background 0.3s ease;
+        }
+
+        .go-to-top:hover {
+            background: #0b93d2; /* Lighter blue on hover */
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: #021a47; /* Dark blue background */
+            color: #ffffff; /* White text */
+        }
+
+        footer a {
+            color: #66ccff; /* Light blue for links */
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!--Navigathin bar-->
+    <nav class="navbar">
+        
+        <ul>
+            <li><img src="images/united-nations-white.png" style="float: left;height: 33px;" alt="united-nations-white.png"></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="Editor'sPage_ST1.html">About</a></li>
+            <li><a href="TeamPage.html">Editors</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="Feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+    <!--Navigathin bar ends here-->
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div>
+            <h1 style="font-family:'arial', sans-serif;text-transform: capitalize;">Coral Reef Deterioration: A Threat to Our Oceans</h1>
+        </div>
+    </div>
+
+    <!-- Intro Paragraph -->
+    <div class="container">
+        <div class="intro">
+            <p>
+                Coral reef deterioration is the gradual decline of coral reef ecosystems,
+                leading to weakened reef structures and loss of biodiversity. As one 
+                of the most valuable marine habitats, coral reefs support countless 
+                species and provide essential benefits to coastal communities. However, 
+                various environmental and human-induced factors are causing their rapid 
+                decline. This page explores the causes, effects, and solutions to coral 
+                reef deterioration, highlighting the urgent need for conservation efforts
+                to protect these fragile ecosystems.
+            </p>
+        </div>
+    </div>
+
+    <!-- Causes for Coral Deterioration -->
+    <div class="container">
+        <div id="causes" class="content-section">
+            <h2>Causes for Coral Reef Deterioration</h2>
+            <div class="content-grid">
+                <div class="content-card">
+                    <h3>Climate Changed</h3>
+                    <p>Rising Ocean Temperatures and acidification due to increased carbon dioxide levels cause coaral bleaching and weeken reefs. </p>
+                </div>
+                <div class="content-card">
+                    <h3>Pollution</h3>
+                    <p>Runoff from agriculture, industry, and sewage contaminates reefs, leading to algal blooms that smoother corals and reduce sunlight penetration.</p>
+                </div>
+                <div class="content-card">
+                    <h3>Overfishing and Destructive Fishing Practices </h3>
+                    <p>Overexploitation of fish stocks and the use of destructive methods like dynamite or cynanide fishing damage reefs directly and distrupt their ecosystems.</p>
+                </div>
+                <div class="content-card">
+                    <h3>Natural Events</h3>
+                    <p>Extreme weather events like hurricanes and earthquakes can cause significant damage to coral reefs.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Consequences of Coral Deterioration -->
+        <div id="effects" class="content-section">
+            <h2>Consequences of Coral Reef Deterioration</h2>
+            <div class="content-grid">
+                <div class="content-card">
+                    <h3>Loss of Biodiversity</h3>
+                    <p>Coral reefs are incredibly diverse ecosystems, and their destruction leads to the loss of countless species of fish, invertebrates and other marine life. </p>
+                </div>
+                <div class="content-card">
+                    <h3>Erosion and Coastal Protection</h3>
+                    <p>Healthy coral reefs act as natural barriers, protecting coastalines from erosion and storm surges.</p>
+                </div>
+                <div class="content-card">
+                    <h3>Economic Impacts</h3>
+                    <p>Coral reefs support tourism, fisheries, and other industries, and their degration can have significant economic consequences for coastal communities.</p>
+                </div>
+                <div class="content-card">
+                    <h3>Food Security</h3>
+                    <p>Coral reefs are important food sources, and their destruction can lead to food insecurity.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Solutions to Coral Deterioration -->
+        <div id="effects" class="content-section">
+            <h2>Solutions to Coral Reef Deterioration</h2>
+            <div class="content-grid">
+                <div class="content-card">
+                    <h3>Reduce Greenhouse Gas Emissions</h3>
+                    <p>Addressing climate change by reducing emissions is crucial to mitigating the effects of rising ocean temperatures and acidification.</p>
+                </div>
+                <div class="content-card">
+                    <h3>Protect Marine Areas</h3>
+                    <p>Establishing marine protected areas and enforcing fishing regulations can help to reduce overfishing and destructive fishing practices.</p>
+                </div>
+                <div class="content-card">
+                    <h3>Reduce Pollution</h3>
+                    <p>Implementing measures to reduce pollution from agriculture, industry, and sewage can help to protect reefs from contamination. </p>
+                </div>
+                <div class="content-card">
+                    <h3>Educate and Raise Awareness</h3>
+                    <p>Educating the public about the importance of coral reefs and the threats they face can help to foster a sense of responsibility and encourage action.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <!-- Call to Action Section -->
+        <div id="cta" class="cta-section">
+            <h2>Take Action on Coral Reef Deterioration</h2>
+            <p>Join the movement to protect Corals from deteriorating.</p>
+            <a href="#">Get Involved</a>
+        </div>
+    </div>
+
+    <!-- Go to Top Button -->
+    <a href="#" class="go-to-top">↑</a>
+
+    <footer>
+        
+        
+        <div class="overlay"></div> 
+    
+        <table id="footer-table">
+        
+            <tr>
+    
+                <td>   
+    
+                    <div class="bottom-links">
+                        <a href="Editor'sPage_ST1.html">Editor's page Student 1</a>
+                        <a href="Editor'sPage_ST2.html">Editor's page Student 2</a>
+                        <a href="Editor'sPage_ST3.html">Editor's page Student 3</a>
+                        <a href="Editor'sPage_ST4.html">Editor's page Student 4</a> 
+                    </div>
+                </td>
+    
+                <td>
+                    <div style="font-size: large;" class="bottom-links">
+                        <a href="home.html">Home</a>
+                        <a href="TeamPage.html">About Us</a>
+                        <a href="volunteer.html">Volunteer</a>
+                        <a style="font-size: small; margin-top: 20px;" href="https://www.cabo-adventures.com/en/blog/are-whale-sharks-dangerous/">image by cabo-adventures.com</a>
+                        
+                    </div>
+    
+    
+                </td>
+                
+                <td>
+                    <div class="bottom-links">
+                        <a href="content_page_ST1.html">Above Page is made by oshadee</a>
+                        <a href="oshadee_info.html">Go to Profile</a>
+                        <a href="content_page_ST1.html">Go to Editor's Page</a>
+                    </div>
+                </td>
+                
+            </tr>
+            
+        </table>
+    </footer>
+</body>
+</html>

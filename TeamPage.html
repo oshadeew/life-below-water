@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Page</title>
+    <link rel="stylesheet" href="Global_style.css">
+    <link rel="icon" type="image/png"  href="images/icon-united-nations.png"> <!--icon in the browser tab-->
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            
+            background: rgb(72, 180, 180);
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 3em;
+            margin-bottom: 40px;
+        }
+
+        /* Team Section Styles */
+        .team-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 60px;
+            margin-bottom: 100px;
+        }
+
+        .team-member {
+            text-align: center;
+            width: 200px;
+        }
+
+        .team-member img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background-color: #d1e6e6;
+            padding: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .team-member img:hover {
+            transform: scale(1.2);
+            box-shadow: 0 0 30px rgb(99, 168, 202);
+        }
+
+        .team-member h3 {
+            margin: 15px 0 10px;
+            font-size: 21px;
+            color: #bbd1d4;
+        }
+
+        /* See More Button and Details */
+        .see-more {
+            padding: 8px 16px;
+            background: #d1e6e6;
+            color: #021a47;
+            border-radius: 20px;
+            font-size: 0.9em;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.3s ease;
+            border: none;
+            outline: none;
+            margin-top: 10px;
+            position: relative;
+        }
+
+        .see-more:hover {
+            background: #319dce;
+            transform: scale(1.05);
+        }
+
+        .details {
+            display: none;
+            position: absolute;
+            top: 120%; /* Increased gap between button and details */
+            left: 50%;
+            transform: translateX(-50%);
+            background: #b0c3ce;
+            color: #021a47;
+            padding: 10px;
+            border-radius: 5px;
+            width: 200px;
+            text-align: left;
+            z-index: 1;
+        }
+
+        .see-more:hover .details {
+            display: block;
+        }
+
+        .details ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .details ul li {
+            margin-bottom: 5px;
+        }
+
+        .details ul li strong {
+            color: #021a47;
+        }
+
+        
+        
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        
+        <ul>
+            <li><img src="images/united-nations-white.png" style="float: left;height: 33px;" alt="united-nations-white.png"></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="Editor'sPage_ST3.html">About</a></li>
+            <li><a href="TeamPage.html">Editors</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="Feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+    <div class="container" style="margin-top: 10%;margin-bottom: 10%;">
+        <!-- Page Title -->
+        <h1>Meet Our Team</h1>
+
+        <!-- Team Section -->
+        <div class="team-section">
+            <!-- Team Member 1 -->
+            <div class="team-member">
+                <img src="https://avataaars.io/?avatarStyle=Transparent&topType=LongHairStraight2&accessoriesType=Blank&hairColor=Black&facialHairType=Blank&clotheType=BlazerSweater&eyeType=Default&eyebrowType=Default&mouthType=Default&skinColor=Light" alt="Avatar of Oshadee Bindya">
+                <h3>Oshadee Bindya</h3>
+                <div class="see-more" onclick="window.location.href='Oshadee_info.html'">
+                    See More
+                    <div class="details">
+                        <ul>
+                            <li><strong>Name:</strong> Oshadee Bindya</li>
+                            <li><strong>Role:</strong> Student 1</li>
+                            <li><strong>Tasks:</strong> 
+                                <ul style="list-style-type: disc; padding-left: 20px; line-height: 1.2;">
+                                    <li>Splash Screen</li>
+                                    <li>Volunteer Page</li>
+                                    <li>Content Page - Coral Reef Reterioration</li>
+                                    <li>Page Editor [Student 1]</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Team Member 2 -->
+            <div class="team-member">
+                <img src="https://avataaars.io/?avatarStyle=Transparent&topType=ShortHairShortCurly&accessoriesType=Blank&hairColor=BrownDark&facialHairType=Blank&clotheType=BlazerShirt&eyeType=Default&eyebrowType=DefaultNatural&mouthType=Twinkle&skinColor=Light" alt="Avatar of Yasiru Sanjana">
+                <h3>Yasiru Sanjana</h3>
+                <div class="see-more" onclick="window.location.href='yasiru_info.html'">
+                    See More
+                    <div class="details">
+                        <ul>
+                            <li><strong>Name:</strong> Yasiru Sanjana</li>
+                            <li><strong>Role:</strong> Student 2</li>
+                            <li><strong>Tasks:</strong> 
+                                <ul style="list-style-type: disc; padding-left: 20px; line-height: 1.2;">
+                                    <li>Home Page</li>
+                                    <li>Table Page</li>
+                                    <li>Content Page -</li>
+                                    <li>Page Editor [Student 2]</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Team Member 3 -->
+            <div class="team-member">
+                <img src="https://avataaars.io/?avatarStyle=Transparent&topType=LongHairBob&accessoriesType=Blank&hairColor=BrownDark&facialHairType=Blank&clotheType=BlazerShirt&eyeType=Default&eyebrowType=DefaultNatural&mouthType=Default&skinColor=Light" alt="Avatar of Senadi Yuhansa">
+                <h3>Senadi Yuhansa</h3>
+                <div class="see-more" onclick="window.location.href='senadi_info.html'">
+                    See More
+                    <div class="details">
+                        <ul>
+                            <li><strong>Name:</strong> Senadi Yuhansa</li>
+                            <li><strong>Role:</strong> Student 3</li>
+                            <li><strong>Tasks:</strong> 
+                                <ul style="list-style-type: disc; padding-left: 20px; line-height: 1.2;">
+                                    <li>Feedback Form</li>
+                                    <li>Team Page</li>
+                                    <li>Content Page - Overfishing</li>
+                                    <li>Page Editor [Student 3]</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Team Member 4 -->
+            <div class="team-member">
+                <img src="https://avataaars.io/?avatarStyle=Transparent&topType=LongHairCurvy&accessoriesType=Blank&hairColor=BrownDark&facialHairType=Blank&clotheType=BlazerShirt&eyeType=Default&eyebrowType=DefaultNatural&mouthType=Default&skinColor=Light" alt="Avatar of Kethmi Edirisinghe">
+                <h3>Kethmi Edirisinghe</h3>
+                <div class="see-more" onclick="window.location.href='kethmi_info.html'">
+                    See More
+                    <div class="details">
+                        <ul>
+                            <li><strong>Name:</strong> Kethmi Edirisinghe</li>
+                            <li><strong>Role:</strong> Student 4</li>
+                            <li><strong>Tasks:</strong> 
+                                <ul style="list-style-type: disc; padding-left: 20px; line-height: 1.2;">
+                                    <li>User Profile</li>
+                                    <li>Sitemap</li>
+                                    <li>Content Page -</li>
+                                    <li>Page Editor [Student 4]</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        
+        
+        <div class="overlay"></div> 
+    
+        <table id="footer-table">
+        
+            <tr>
+    
+                <td>   
+    
+                    <div class="bottom-links">
+                        <a href="Editor'sPage_ST1.html">Editor's page Student 1</a>
+                        <a href="Editor'sPage_ST2.html">Editor's page Student 2</a>
+                        <a href="Editor'sPage_ST3.html">Editor's page Student 3</a>
+                        <a href="Editor'sPage_ST4.html">Editor's page Student 4</a> 
+                    </div>
+                </td>
+    
+                <td>
+                    <div style="font-size: large;" class="bottom-links">
+                        <a href="home.html">Home</a>
+                        <a href="TeamPage.html">About Us</a>
+                        <a href="volunteer.html">Volunteer</a>
+                        <a style="font-size: small; margin-top: 20px;" href="https://www.cabo-adventures.com/en/blog/are-whale-sharks-dangerous/">image by cabo-adventures.com</a>
+                        
+                    </div>
+    
+    
+                </td>
+                
+                <td>
+                    <div class="bottom-links">
+                        <a href="content_page_ST2.html">Above Page is made by senadi</a>
+                        <a href="senadi_info.html">Go to Profile</a>
+                        <a href="Editor'sPage_ST3.html">Go to Editor's Page</a>
+                    </div>
+                </td>
+                
+            </tr>
+            
+        </table>
+    </footer>
+
+    <!-- Footer -->
+    
+</body>
+</html>

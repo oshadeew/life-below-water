@@ -1,0 +1,58 @@
+/* Reset styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background for visibility */
+body {
+    background-image: url("images/Sigiriya.jpeg");;
+    
+}
+
+/* Frosted Glass Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 0;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);  /* Transparent White */
+    backdrop-filter: blur(10px);  /* Frosted Glass Effect */
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2); /* Subtle border */
+}
+
+/* Navbar Links */
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.navbar ul li {
+    display: inline;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 10px 15px;
+    transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: cyan;
+}
+
+/* Content Styling */
+.content {
+    margin-top: 100px;
+    text-align: center;
+    padding: 50px;
+    color: white;
+}
